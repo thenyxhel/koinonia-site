@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Koinonia">
+  <defs>
+    <linearGradient id="a" gradientUnits="userSpaceOnUse" x1="49" y1="39" x2="75" y2="13"><stop offset="0" stop-color="#FF4D00"/><stop offset=".6" stop-color="#FF7A1A"/><stop offset="1" stop-color="#FFC24A"/></linearGradient>
+    <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="80" y1="127" x2="170" y2="24"><stop offset="0" stop-color="#FF4D00"/><stop offset=".6" stop-color="#FF7A1A"/><stop offset="1" stop-color="#FFC24A"/></linearGradient>
+    <linearGradient id="c" gradientUnits="userSpaceOnUse" x1="88" y1="118" x2="166" y2="178"><stop offset="0" stop-color="#FF7A1A"/><stop offset="1" stop-color="#FF4D00"/></linearGradient>
+  </defs>
+  <path fill="url(#a)" d="M49,26a13,13 0 1,0 26,0a13,13 0 1,0 -26,0z"/>
+  <path fill="#fff" d="M62,50a15,15 0 0,1 15,15v98a15,15 0 0,1 -15,15a15,15 0 0,1 -15,-15v-98a15,15 0 0,1 15,-15z"/>
+  <path fill="url(#b)" d="M80,108 C104,96 120,78 128,54 C134,66 133,78 126,90 C144,78 156,56 160,24 C176,62 164,104 118,122 C104,127 92,126 80,120 Z"/>
+  <path fill="url(#c)" d="M88,124 L114,118 L166,176 L134,178 Z"/>
+</svg>
